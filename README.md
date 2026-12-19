@@ -10,7 +10,7 @@ I'm working on an updated design that replaces the DHT22 with an SHT45 and reloc
 
 Please hold off on building or using the current version until the revised design has been completed and tested.
 
-Updates coming soon!
+**Orders are on hold.** The [current project notes](https://pipbuilds.com/projects/decora-sensor/) explain the revision. For a different build, see the [original MultiSensor](https://pipbuilds.com/projects/multi-sensor/).
 
 This project is based on my original ESPHome MultiSensor, redesigned to create a cleaner, wall-mounted installation. It combines **human presence detection, ambient light, temperature, and humidity sensing** into one device that integrates directly with ESPHome and Home Assistant.
 
@@ -49,6 +49,8 @@ Whether you're interested in home automation, energy savings, environmental moni
 - 3D-printable enclosure components
 
 ## Hardware
+
+The parts below document the DHT22 prototype. Wait for the revised parts list before ordering.
 
 ### Main Components
 
@@ -93,7 +95,7 @@ A few basic electronics tools will make the build much easier:
 
 ## ESPHome Firmware
 
-The ESPHome configuration for this project is located in the **Firmware** folder.
+The ESPHome configuration for this project is located in the [firmware folder](firmware/).
 
 Have a look through the configuration before using it. Depending on your hardware and Home Assistant setup, you may need to copy or modify portions of the configuration for your own ESPHome device.
 
@@ -135,7 +137,7 @@ Instead of assembling everything on a breadboard or using a large amount of poin
   <img width="350" alt="Assembled Decora Multi-Sensor PCB" src="https://github.com/user-attachments/assets/1c8466a2-de4e-4e23-90db-ebf8baf1f53b" />
 </p>
 
-The PCB design files are available in the **PCB** folder of this repository.
+The PCB design files are available in [PCB files](PCB%20files/) for reference.
 
 Gerber files are also included if you'd like to have the board manufactured yourself.
 
